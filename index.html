@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Youssef Driouiche</title>
+<meta name="description" content="Portfolio de Youssef Driouiche, étudiant ingénieur en Data Science et IA à l'EMSI, à la recherche d'un stage PFE.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#2137c9;--deep:#14207c;--pink:#ffc4d3;--lime:#e6ff55;--ink:#11163d;--soft:#454b74}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{color-scheme:light;background:#fff;color:var(--ink);font:17px/1.55 Outfit,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(48px,6vw,88px) max(5vw,18px)}
+.in{max-width:1180px;margin:auto}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+header{position:sticky;top:0;z-index:2;background:var(--blue);color:#fff;padding:6px max(5vw,18px)}
+header .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 24px}
+header a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+header a:hover{text-decoration:underline}
+header b{font-weight:700}
+nav{display:flex;gap:22px}
+.hero{background:var(--blue);color:#fff;padding-block:clamp(24px,3vw,48px) clamp(40px,5vw,72px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center}
+h1{font-size:clamp(38px,5vw,56px);line-height:1.05;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(30px,3.6vw,42px);line-height:1.08;font-weight:800;letter-spacing:-.015em;margin-bottom:32px}
+h3{font-size:24px;line-height:1.2;font-weight:700}
+.hero p{margin:18px 0 26px;max-width:34em;font-size:19px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;font-weight:700;text-decoration:none;background:var(--lime);color:var(--ink)}
+.btn.alt{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.btn:hover{background:#fff;color:var(--ink)}
+.hero svg{display:block;width:100%;height:auto}
+.big{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px);align-items:center}
+.pink{background:var(--pink)}
+.num{font-size:clamp(96px,17vw,210px);line-height:.85;font-weight:800;letter-spacing:-.05em;color:var(--blue)}
+.num+p{margin-top:16px;font-weight:500}
+.tech{font-weight:500;color:var(--blue);margin-top:14px}
+.txt p{margin-top:12px;max-width:62ch}
+.steps{list-style:none;padding:0;margin-top:22px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.steps li{background:var(--blue);color:#fff;padding:14px;font-weight:500;line-height:1.25;font-size:16px}
+.steps li:first-child{border-radius:14px 0 0 14px}.steps li:last-child{border-radius:0 14px 14px 0;background:var(--lime);color:var(--ink)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,72px)}
+.two ul{padding-left:20px;margin-top:12px}.two li{margin-top:6px}
+.links{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:10px}
+.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--blue)}
+.deep{background:var(--deep);color:#fff}
+dl{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:0 32px}
+dt,dd{padding:16px 0;border-top:1px solid #ffffff38}
+dt{font-weight:700;color:var(--lime)}dd{font-size:19px}
+.meta{color:var(--soft)}
+.about{display:grid;grid-template-columns:208px minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.about img{width:208px;max-width:100%;border-radius:18px;display:block}
+.contact{background:var(--lime)}
+.contact .mail{font-size:clamp(20px,3.4vw,38px);font-weight:700;overflow-wrap:anywhere}
+@media(max-width:820px){.hero .in,.big,.two{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:540px;margin:auto}}
+@media(max-width:560px){body{font-size:16px}nav{gap:18px}.steps{grid-template-columns:minmax(0,1fr)}.steps li:first-child{border-radius:14px 14px 0 0}.steps li:last-child{border-radius:0 0 14px 14px}
+dl{grid-template-columns:minmax(0,1fr)}dt{padding-bottom:0}dd{border:0;padding-top:4px;font-size:17px}.about{grid-template-columns:minmax(0,1fr)}header{position:static}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="in"><a href="#top"><b>Youssef Driouiche</b></a>
+<nav aria-label="Sections"><a href="#projets">Projets</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a></nav></div></header>
+<main id="top">
+<section class="band hero"><div class="in">
+<div><h1>Je conçois des modèles d'IA et les applications qui les utilisent</h1>
+<p>Étudiant en 5ème année d'ingénierie à l'EMSI, option Intelligence Artificielle et Sciences des Données. Je cherche un stage de fin d'études (PFE) en Data Science et IA.</p>
+<div class="btns"><a class="btn" href="CV_Youssef_DRIOUICHE.pdf" download>Télécharger mon CV</a><a class="btn alt" href="#contact">Me contacter</a></div></div>
+<svg viewBox="0 0 600 500" role="img" aria-label="Illustration : un visage souriant analysé par une caméra, dont l'émotion devient une onde sonore">
+<defs><clipPath id="f"><path d="M178 190C178 95 235 62 300 62s122 33 122 128c0 112-52 190-122 190S178 302 178 190Z"/></clipPath>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3f58ef"/><stop offset="1" stop-color="#2c43dc"/></linearGradient></defs>
+<circle cx="300" cy="230" r="222" fill="url(#g)"/>
+<path d="M120 452c14-62 70-86 132-92h96c62 6 118 30 132 92a222 222 0 0 1-360 0Z" fill="#e6ff55"/>
+<path d="M348 360c62 6 118 30 132 92-24 0-90-20-132-92Z" fill="#c3df2d"/>
+<path d="M254 330h92v44c-20 30-72 30-92 0Z" fill="#ef9db2"/>
+<path d="M178 190C178 95 235 62 300 62s122 33 122 128c0 112-52 190-122 190S178 302 178 190Z" fill="#ffc4d3"/>
+<path clip-path="url(#f)" d="M352 40c30 110 24 240-60 350h160V40Z" fill="#f7adc0"/>
+<path d="M166 196C150 90 214 26 306 28c98 2 146 72 128 168-18-20-22-48-28-70-50 18-138 14-176-14-22 18-42 46-64 84Z" fill="#14207c"/>
+<g fill="none" stroke="#14207c" stroke-width="7" stroke-linecap="round"><path d="M218 176q24-14 48 0M334 176q24-14 48 0M300 208l-10 48q10 8 22 2"/></g>
+<ellipse cx="243" cy="208" rx="10" ry="13" fill="#14207c"/><ellipse cx="358" cy="208" rx="10" ry="13" fill="#14207c"/>
+<path d="M242 288q58 20 116 0-12 54-58 54t-58-54Z" fill="#14207c"/><path d="M252 294q48 14 96 0l-5 14q-43 10-86 0Z" fill="#fff"/>
+<g stroke="#2137c9" stroke-width="2" fill="none" opacity=".75"><path d="M194 208l49 0 57 50 58-50 48 0M243 208l-1 80 58-30 58 30 0-80M242 288l58 54 58-54M194 208l48 80M406 208l-48 80"/></g>
+<g fill="#fff" stroke="#2137c9" stroke-width="3"><circle cx="194" cy="208" r="6"/><circle cx="406" cy="208" r="6"/><circle cx="300" cy="258" r="6"/><circle cx="242" cy="288" r="6"/><circle cx="358" cy="288" r="6"/><circle cx="300" cy="342" r="6"/></g>
+<g fill="none" stroke="#e6ff55" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M140 92V40h52M408 40h52v52M460 350v46h-46M186 396h-46v-46"/></g>
+<rect x="418" y="112" width="112" height="46" rx="23" fill="#fff"/><text x="474" y="143" text-anchor="middle" font-size="24" font-weight="700" fill="#14207c" font-family="Outfit,Segoe UI,sans-serif">joie</text>
+<g id="w" fill="#fff"></g>
+</svg></div></section>
+
+<section class="band pink" id="projets"><div class="in big">
+<div><div class="num">70&nbsp;%</div><p>de précision en validation sur FER-2013</p></div>
+<div class="txt"><h2 style="margin-bottom:0">Emotion Music System</h2>
+<p>Le système lit l'émotion d'un visage en temps réel par webcam, puis lance une musique adaptée. La reconnaissance repose sur un CNN que j'ai entraîné avec PyTorch.</p>
+<ol class="steps"><li>Image de la webcam</li><li>Visage détecté</li><li>Émotion prédite par le CNN</li><li>Musique adaptée</li></ol>
+<p class="tech">Python, PyTorch, OpenCV, pygame</p>
+<div class="links"><a href="https://github.com/Megatorch0/emotion-music-system" target="_blank" rel="noopener">Voir le code</a></div></div>
+</div></section>
+
+<section class="band"><div class="in two">
+<article><h3>HORTIS, plateforme de gestion de chantiers</h3>
+<ul><li>Site vitrine et dashboard sécurisé pour suivre clients, chantiers, demandes et entretien</li><li>Diagnostic des maladies de plantes à partir de photos : après un premier modèle Keras, peu fiable sur des images réelles, intégration de l'API Gemini</li><li>Base PostgreSQL, authentification et tests unitaires</li></ul>
+<p class="tech">Next.js, TypeScript, Supabase/PostgreSQL, Gemini API</p>
+<div class="links"><a href="https://hortis.vercel.app" target="_blank" rel="noopener">Voir le site</a><a href="https://github.com/Megatorch0/Hortis" target="_blank" rel="noopener">Voir le code</a></div></article>
+<article><h3>Analyse prédictive du marché immobilier marocain</h3>
+<ul><li>Collecte des annonces par web scraping et nettoyage des données</li><li>Analyse exploratoire</li><li>Modèle de prédiction des prix et dashboard interactif</li></ul>
+<p class="tech">Python, BeautifulSoup, pandas, scikit-learn, Streamlit</p></article>
+</div></section>
+
+<section class="band deep"><div class="in"><h2>Compétences</h2>
+<dl><dt>Data Science et IA</dt><dd>Deep Learning (CNN, PyTorch), OpenCV, pandas, NumPy, scikit-learn, Matplotlib, notions de Big Data</dd>
+<dt>Langages</dt><dd>Python, C, C++, Java, SQL, JavaScript, TypeScript</dd>
+<dt>Web et back-end</dt><dd>HTML, CSS, Next.js, PHP, PrestaShop, Supabase, API REST</dd>
+<dt>Bases de données</dt><dd>SQL, PostgreSQL, notions de NoSQL</dd>
+<dt>Outils et systèmes</dt><dd>Git, GitHub, VS Code, Linux (Unix)</dd>
+<dt>Langues</dt><dd>Arabe (langue maternelle), français (courant), anglais (courant), espagnol (débutant)</dd></dl></div></section>
+
+<section class="band" id="parcours"><div class="in"><h2>Parcours</h2><div class="about">
+<img src="photo.jpg" width="208" height="260" alt="Portrait de Youssef Driouiche">
+<div class="two">
+<div><h3>Stagiaire Développeur Full Stack et IA</h3><p class="meta">HORTIS Landscaping, Marrakech, 2026. Deux mois, en binôme.</p>
+<h3 style="margin-top:28px">Stagiaire Développeur Web</h3><p class="meta">Network Service Info, Marrakech, 2025. Un mois.</p><p>Création d'un site web avec PrestaShop.</p>
+<h3 style="margin-top:28px">Cycle ingénieur, 5ème année</h3><p class="meta">EMSI, École Marocaine des Sciences de l'Ingénieur. Diplôme prévu en 2027.</p></div>
+<div><h3>Certifications</h3><ul><li>Introduction to NoSQL Databases, IBM (Coursera)</li><li>Introduction to Big Data, UC San Diego (Coursera)</li><li>Using Python to Access Web Data (Coursera)</li><li>Interactivity with JavaScript (Coursera)</li><li>Introduction à la programmation orientée objet, C++ (Coursera)</li><li>The Unix Workbench (Coursera)</li></ul></div>
+</div></div></div></section>
+</main>
+<footer class="band contact" id="contact"><div class="in"><h2>Vous proposez un stage PFE ?</h2>
+<a class="mail" href="mailto:youssef2004driouiche@gmail.com">youssef2004driouiche@gmail.com</a>
+<div class="links"><a href="https://www.linkedin.com/in/youssef-driouiche" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/Megatorch0" target="_blank" rel="noopener">GitHub</a></div>
+<p>Marrakech, Maroc</p></div></footer>
+<script>
+{let s='';for(let i=0;i<29;i++){const h=12+46*Math.abs(Math.sin(i*.75)*Math.cos(i*.21));s+=`<rect x="${70+i*16}" y="${442-h/2}" width="8" height="${h}" rx="4"/>`}
+const w=document.getElementById('w');w.innerHTML=s;w.setAttribute('fill','#2137c9');w.insertAdjacentHTML('beforebegin','<rect x="44" y="400" width="512" height="84" rx="42" fill="#fff"/>')}
+</script>
+</body></html>
